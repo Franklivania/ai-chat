@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Paul de Fitzgerald",
+    "role": "Aristocrat",
+    "image": "aristocrat"
+  },
+  {
+    "name": "Ella Finbley",
+    "role": "Charming girl",
+    "image":"girl"
+  },
+  {
+    "name": "Irie Adassa",
+    "role": "Mama",
+    "image":"jamaican"
+  }
+]
